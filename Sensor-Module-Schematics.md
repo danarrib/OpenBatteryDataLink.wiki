@@ -30,16 +30,16 @@ So, we have here 4 voltage dividers. According to the Ohms Law:
 ![Ohms Law](https://i.imgur.com/mVTjYul.png)
 
 All the R2 resistors are 220k, so:
-1st will divide voltage by 2 (Because R1 is 220k)
-2nd will divide voltage by 3 (Because R1 is 440k)
-3rd will divide voltage by 4 (Because R1 is 660k)
-4th will divide voltage by 5 (Because R1 is 880k)
+- 1st will divide voltage by 2 (Because R1 is 220k)
+- 2nd will divide voltage by 3 (Because R1 is 440k)
+- 3rd will divide voltage by 4 (Because R1 is 660k)
+- 4th will divide voltage by 5 (Because R1 is 880k)
 
 Considering that each Lipo cell can go up to 4.2V, each voltage divider will output at most:
-1st: 2.10V (4.2 / 2)
-2nd: 2.80V (8.4 / 3)
-3rd: 3.15V (12.6 / 4)
-4th: 3.36V (16.8 / 5)
+- 1st: 2.10V (4.2 / 2)
+- 2nd: 2.80V (8.4 / 3)
+- 3rd: 3.15V (12.6 / 4)
+- 4th: 3.36V (16.8 / 5)
 
 Since max input voltage that Arduino can handle is 5V, we are good to go.
 
