@@ -23,5 +23,7 @@ The Battery sensor device must be connected to each cell to be able to properly 
 
 ![4-cell sensor module prototype](https://i.imgur.com/07vli9H.jpg)
 
+See [Sensor Module Schematics](https://github.com/danarrib/OpenBatteryDataLink/wiki/Sensor-Module-Schematics) for more information.
+
 ## Integrated Flight Controllers
 For now, only [InavFlight](https://github.com/iNavFlight/inav) will be integrated. But since this protocol is open, anyone can implement it on other autopilot systems.
