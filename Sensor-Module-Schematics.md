@@ -53,3 +53,14 @@ Example:
 - Cell 3: (3.15 * 4) - 8.40 = 4.20
 - Cell 4: (3.36 * 5) - 12.6 = 4.20
 
+You will need to adjust the Divider Scale in order to calibrate the voltage readings. Resistors have minor differences in resistance (up to 10% in some cases), and the internal arduino voltage regulator sometimes output less than 5v, so the voltage reference is not very reliable and each board will need different divider scales and voltage reference values.
+
+On my particular case:
+`// Sensor Setup`
+`float ReferenceVoltage = 4.55;    // Voltage that powers the Arduino Board (usually from it's voltage regulator)`
+
+`// Set the available analog pins for voltage monitoring (in the correct cell order)`
+`int CellsPins[] = {A0, A1, A2, A3};`
+
+`// Set the Voltage divider scale for each analog pin, according to the resistors used on each cell.`
+`float DividerScale[] = {2.25, 3.29, 4.315, 5.462};`
