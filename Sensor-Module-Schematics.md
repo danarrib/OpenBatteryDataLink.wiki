@@ -43,8 +43,7 @@ Considering that each Lipo cell can go up to 4.2V, each voltage divider will out
 
 Since max input voltage that Arduino can handle is 5V, we are good to go.
 
-To figure out each cell voltage, we just need to do some math:
-But we need to subtract the previous cell voltage, otherwise we will get voltage for all cells in series.
+To figure out each cell voltage, we just need to do some math, just don't forget to subtract the previous cell voltage, otherwise we will get voltage for all cells in series:
 
 `Cell voltage = (Sensor Voltage * Divider Scale) - Previous Sensor voltage`
 
