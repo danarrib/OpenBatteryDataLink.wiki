@@ -1,4 +1,3 @@
-# Open Battery Data Link
 Open Battery Data Link is an Open Source Protocol created to be a standard communication protocol for battery information for electronic devices. It's intended to be used on a sensor device connected directly to the battery cells of a battery pack, and on a battery-consuming device, so it can monitor battery status.
 
 This protocol started due a need to provide Battery Pack information for RC Model Aircraft Flight Controllers. 
