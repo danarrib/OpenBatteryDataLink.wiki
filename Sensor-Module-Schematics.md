@@ -12,7 +12,7 @@ Arduino Pro Micro works on 5V, so you'll need to build a voltage divider circuit
 Here some schematics for a simple voltage divider:
 ![Simple voltage divider](https://i.imgur.com/jUpxcjn.png)
 
-Just wire two resistors between positive and negative leads. The voltage between these two resistors are divided. How divided? It depends on the resistance value of each resistor. Two equal resistors will make the voltage be half of it's original value. So if you power this circuit with 4.20V, it'll drop it to 2.20V.
+Just wire two resistors between positive and negative leads. The voltage between these two resistors are divided. How divided? It depends on the resistance value of each resistor. Two equal resistors will make the voltage be half of it's original value. So if you power this circuit with 4.20V, it'll drop it to 2.10V.
 
 Using higher resistance resistors will make the circuit more efficient by throwing less energy away. I like to use 220k ohm resistors, and I have lots of it, so this is what I did:
 
