@@ -16,17 +16,17 @@ This is the data structure:
       uint16_t PackVoltage;        // 2 bytes (2 decimal digits, max value 655.35)
       uint16_t HigherCellVoltage;  // 2 bytes (2 decimal digits, max value 655.35)
       uint16_t LowerCellVoltage;   // 2 bytes (2 decimal digits, max value 655.35)
-      uint16_t TotalmAhUsed;       // 2 bytes (no decimal digits, max value 65535)
+      uint16_t TotalmAhUsed;       // 2 bytes (max value 65535)
       uint16_t AmpsDraw;           // 2 bytes (2 decimal digits, max value 655.35)
     } BatteryPackInformation;
 
 - PackNumber - The number of the battery pack that this message belongs to. It must be from 0 to 255.
-- CellCount - The number of cells on this battery pack. Besides the max value is 255, the protocol restricts it do 16.
+- CellCount - The quantity of cells on this battery pack. Besides the max value is 255, the protocol restricts it do 128.
 - PackVoltage - The entire battery pack voltage. It's a integer number from 0 to 65535, but it must be divided by 100 since it have 2 decimal places.
 - HigherCellVoltage - The voltage of the most charged cell in the battery pack. Last two digits are decimal places so it must be divided by 100.
 - LowerCellVoltage - The voltage of the least charged cell in the battery pack. Last two digits are decimal places so it must be divided by 100.
 - TotalmAhUsed - The total mili ampere hour consumed from the battery pack. It always starts with 0 and increase as the battery is being used.
-- AmpsDraw - The amount of current being used on the exact moment of measurement. It have two decimal places, so this number must be divided by 100.
+- AmpsDraw - The amount of current being used on the exact moment of measurement. It has two decimal places, so this number must be divided by 100.
 
 ## Version Information
 
